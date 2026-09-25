@@ -341,8 +341,21 @@ a:hover {
 .lead {
   font-size: 1.1rem;
   color: rgba(255, 255, 255, 0.88);
-  margin: 0 0 1.75rem;
+  margin: 0 0 1rem;
   max-width: 36ch;
+}
+
+.hero__pricing {
+  margin: 0 0 1.5rem;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 40ch;
+}
+
+.hero__pricing strong {
+  color: var(--color-white);
+  font-weight: 700;
 }
 
 .hero__ctas {
@@ -540,6 +553,26 @@ a:hover {
 .book-grid > div > p {
   color: var(--color-muted);
   margin: 0 0 1rem;
+}
+
+.diagnostic-callout {
+  margin: 0 0 1.25rem;
+  padding: 1rem 1.15rem;
+  background: var(--color-white);
+  border-radius: var(--radius);
+  border: 1px solid rgba(26, 43, 74, 0.12);
+  box-shadow: 0 2px 12px rgba(26, 43, 74, 0.06);
+}
+
+.diagnostic-callout p {
+  margin: 0;
+  font-size: 0.925rem;
+  line-height: 1.55;
+  color: var(--color-text);
+}
+
+.diagnostic-callout strong {
+  color: var(--color-navy);
 }
 
 .check-list {
