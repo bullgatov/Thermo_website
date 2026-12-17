@@ -159,7 +159,7 @@ function buildHelloMessage(parsed) {
   return (
     "Hello, " +
     name +
-    "! We received your request for a " +
+    "! Thermo Appliance Repair received your request for a " +
     appliance +
     " diagnostic. The diagnostic fee is $80, and I can schedule you for " +
     date +
